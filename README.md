@@ -34,3 +34,28 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+Problems Faced
+
+Google Login Redirected Back to Login Page
+
+Problem: Session was not being detected after OAuth redirect.
+Solution: Implemented getUser() and onAuthStateChange() to detect authenticated user.
+
+
+404 Error When Clicking Bookmark
+
+Problem: URLs without https:// were treated as internal routes.
+Solution: Automatically formatted URLs to prepend https:// if missing.
+
+eal-Time Not Working Initially
+
+Problem: bookmarks table was not added to supabase_realtime publication.
+Solution: Added table under Database → Publications → supabase_realtime.
+
+supabase Client SSR Error in Next.js
+
+Problem: Supabase client imported in Server Component.
+Solution: Marked component with 'use client' and used @supabase/supabase-js.
+
+
